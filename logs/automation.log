@@ -1,0 +1,655 @@
+2026-12-12 02:11:10 INFO  LoginTest - Starting test execution
+2026-12-12 02:11:15 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 02:11:15 INFO  LoginTest - Executing valid login test
+2026-12-12 02:11:15 INFO  LoginTest - Login successful
+2026-12-12 02:11:15 INFO  LoginTest - Test passed successfully
+2026-12-12 02:11:15 INFO  LoginTest - Browser closed
+2026-12-12 02:11:16 INFO  LoginTest - Extent report generated
+2026-12-12 02:17:45 INFO  LoginTest - Starting test execution
+2026-12-12 02:17:51 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 02:17:51 INFO  LoginTest - Executing valid login test
+2026-12-12 02:17:51 INFO  LoginTest - Login successful
+2026-12-12 02:17:51 INFO  LoginTest - Test passed successfully
+2026-12-12 02:17:51 INFO  LoginTest - Browser closed
+2026-12-12 02:17:51 INFO  LoginTest - Extent report generated
+2026-12-12 02:24:08 INFO  AddToCartTest - Starting test execution
+2026-12-12 02:24:12 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 02:24:12 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 02:24:13 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 02:24:13 INFO  AddToCartTest - Test passed successfully
+2026-12-12 02:24:13 INFO  AddToCartTest - Browser closed
+2026-12-12 02:24:13 INFO  AddToCartTest - Extent report generated
+2026-12-12 02:25:05 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 02:25:08 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 02:25:08 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 02:25:19 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 02:25:19 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 02:25:19 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 02:25:19 INFO  RemoveFromCartTest - Extent report generated
+2026-12-12 02:27:33 INFO  ProductSortingTest - Starting test execution
+2026-12-12 02:27:39 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 02:27:39 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 02:27:39 ERROR ProductSortingTest - Test failed
+java.lang.AssertionError: Products are not sorted by price!: Lists differ at element [0]: 7.99 != 29.99 expected [7.99] but found [29.99]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at ProductSortingTest.sortProductsByPriceLowToHighTest(ProductSortingTest.java:37)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:27:39 INFO  ProductSortingTest - Browser closed
+2026-12-12 02:27:40 INFO  ProductSortingTest - Extent report generated
+2026-12-12 02:29:28 INFO  ProductSortingTest - Starting test execution
+2026-12-12 02:29:32 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 02:29:32 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 02:29:32 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 02:29:32 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 02:29:33 INFO  ProductSortingTest - Browser closed
+2026-12-12 02:29:33 INFO  ProductSortingTest - Extent report generated
+2026-12-12 02:34:29 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:34:33 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:34:33 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:34:34 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 02:34:34 INFO  CheckoutTest - Test passed successfully
+2026-12-12 02:34:34 INFO  CheckoutTest - Browser closed
+2026-12-12 02:34:34 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:36:07 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 02:36:11 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 02:36:11 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 02:36:11 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 02:36:11 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 02:36:11 INFO  InvalidLoginTest - Browser closed
+2026-12-12 02:36:12 INFO  InvalidLoginTest - Extent report generated
+2026-12-12 02:36:40 INFO  AddToCartTest - Starting test execution
+2026-12-12 02:36:44 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 02:36:44 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 02:36:44 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 02:36:44 INFO  AddToCartTest - Test passed successfully
+2026-12-12 02:36:44 INFO  AddToCartTest - Browser closed
+2026-12-12 02:36:44 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:36:46 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:36:46 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:36:46 ERROR CheckoutTest - Test failed
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4c280d60c325f40ad37073bb13a812fa, getElementText {id=f.57AC72C9F751282DBBFA482F8F89F815.d.23E5907851285215DF1B0A6EFB14BC2C.e.21}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/8h/221mbkss4w1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50851}, goog:processID: 71763, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50851/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (4c280d60c325f40ad37073bb13a812fa)] -> class name: title]
+Session ID: 4c280d60c325f40ad37073bb13a812fa
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.stqa.pages.CartPage.getCartTitle(CartPage.java:19)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:32)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:36:47 INFO  CheckoutTest - Browser closed
+2026-12-12 02:36:47 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 02:36:48 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 02:36:48 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 02:36:48 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 02:36:48 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 02:36:48 INFO  InvalidLoginTest - Browser closed
+2026-12-12 02:36:48 INFO  LoginTest - Starting test execution
+2026-12-12 02:36:49 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 02:36:49 INFO  LoginTest - Executing valid login test
+2026-12-12 02:36:49 INFO  LoginTest - Login successful
+2026-12-12 02:36:50 INFO  LoginTest - Test passed successfully
+2026-12-12 02:36:50 INFO  LoginTest - Browser closed
+2026-12-12 02:36:50 INFO  ProductSortingTest - Starting test execution
+2026-12-12 02:36:51 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 02:36:51 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 02:36:51 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 02:36:51 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 02:36:52 INFO  ProductSortingTest - Browser closed
+2026-12-12 02:36:52 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 02:36:53 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 02:36:53 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 02:37:03 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 02:37:03 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 02:37:03 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 02:37:03 INFO  com.stqa.tests.BrowserTest - Starting test execution
+2026-12-12 02:37:05 INFO  com.stqa.tests.BrowserTest - SauceDemo website opened successfully
+2026-12-12 02:37:05 INFO  com.stqa.tests.BrowserTest - Test passed successfully
+2026-12-12 02:37:05 INFO  com.stqa.tests.BrowserTest - Browser closed
+2026-12-12 02:37:05 INFO  AddToCartTest - Extent report generated
+2026-12-12 02:44:41 INFO  AddToCartTest - Starting test execution
+2026-12-12 02:44:46 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 02:44:46 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 02:44:46 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 02:44:46 INFO  AddToCartTest - Test passed successfully
+2026-12-12 02:44:46 INFO  AddToCartTest - Browser closed
+2026-12-12 02:44:46 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:44:48 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:44:48 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:44:48 ERROR CheckoutTest - Test failed
+java.lang.AssertionError: Cart page not opened! expected [Your Cart] but found [Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:44:48 INFO  CheckoutTest - Browser closed
+2026-12-12 02:44:48 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 02:44:50 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 02:44:50 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 02:44:50 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 02:44:50 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 02:44:50 INFO  InvalidLoginTest - Browser closed
+2026-12-12 02:44:50 INFO  LoginTest - Starting test execution
+2026-12-12 02:44:52 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 02:44:52 INFO  LoginTest - Executing valid login test
+2026-12-12 02:44:52 INFO  LoginTest - Login successful
+2026-12-12 02:44:53 INFO  LoginTest - Test passed successfully
+2026-12-12 02:44:53 INFO  LoginTest - Browser closed
+2026-12-12 02:44:53 INFO  ProductSortingTest - Starting test execution
+2026-12-12 02:44:54 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 02:44:54 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 02:44:54 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 02:44:54 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 02:44:54 INFO  ProductSortingTest - Browser closed
+2026-12-12 02:44:54 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 02:44:56 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 02:44:56 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 02:45:06 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 02:45:06 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 02:45:06 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 02:45:06 INFO  com.stqa.tests.BrowserTest - Starting test execution
+2026-12-12 02:45:08 INFO  com.stqa.tests.BrowserTest - SauceDemo website opened successfully
+2026-12-12 02:45:08 INFO  com.stqa.tests.BrowserTest - Test passed successfully
+2026-12-12 02:45:08 INFO  com.stqa.tests.BrowserTest - Browser closed
+2026-12-12 02:45:08 INFO  AddToCartTest - Extent report generated
+2026-12-12 02:45:22 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:45:25 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:45:25 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:45:25 ERROR CheckoutTest - Test failed
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c1e3620e0d8d04d5405cdbe44f9a60a7, getElementText {id=f.D59A35CF86802877C291462BDD640FD7.d.449AB098E298376CA1F02FFD39BA93EF.e.20}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/8h/221mbkss4w1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51002}, goog:processID: 72809, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51002/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (c1e3620e0d8d04d5405cdbe44f9a60a7)] -> class name: title]
+Session ID: c1e3620e0d8d04d5405cdbe44f9a60a7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.stqa.pages.CartPage.getCartTitle(CartPage.java:19)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:32)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:45:26 INFO  CheckoutTest - Browser closed
+2026-12-12 02:45:26 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:45:54 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:45:57 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:45:57 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:45:57 ERROR CheckoutTest - Test failed
+java.lang.AssertionError: Cart page not opened! expected [Your Cart] but found [Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:45:57 INFO  CheckoutTest - Browser closed
+2026-12-12 02:45:57 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:50:05 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:50:10 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:50:10 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:50:21 ERROR CheckoutTest - Test failed
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: finish (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/8h/221mbkss4w1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51043}, goog:processID: 72988, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51043/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cbba271378b447cd96d84c6bb1d2edbc
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.stqa.pages.CheckoutPage.clickFinish(CheckoutPage.java:50)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:50:21 INFO  CheckoutTest - Browser closed
+2026-12-12 02:50:21 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:52:00 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:52:05 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:52:05 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:52:06 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 02:52:06 INFO  CheckoutTest - Test passed successfully
+2026-12-12 02:52:06 INFO  CheckoutTest - Browser closed
+2026-12-12 02:52:06 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:52:21 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:52:24 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:52:24 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:52:25 ERROR CheckoutTest - Test failed
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf999710562a18f212e88833f17f5c64, getElementText {id=f.B8FEDEB8E5A0AF1AEA3A0B6000BFB326.d.53E48501B0476A94AF65A4DC1A30B87C.e.21}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/8h/221mbkss4w1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51085}, goog:processID: 73169, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51085/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (cf999710562a18f212e88833f17f5c64)] -> class name: title]
+Session ID: cf999710562a18f212e88833f17f5c64
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.stqa.pages.CartPage.getCartTitle(CartPage.java:19)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:32)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-12 02:52:25 INFO  CheckoutTest - Browser closed
+2026-12-12 02:52:25 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:53:42 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:53:45 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:53:45 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:53:46 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 02:53:46 INFO  CheckoutTest - Test passed successfully
+2026-12-12 02:53:46 INFO  CheckoutTest - Browser closed
+2026-12-12 02:53:46 INFO  CheckoutTest - Extent report generated
+2026-12-12 02:54:51 INFO  AddToCartTest - Starting test execution
+2026-12-12 02:54:55 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 02:54:55 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 02:54:55 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 02:54:55 INFO  AddToCartTest - Test passed successfully
+2026-12-12 02:54:56 INFO  AddToCartTest - Browser closed
+2026-12-12 02:54:56 INFO  CheckoutTest - Starting test execution
+2026-12-12 02:54:57 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 02:54:57 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 02:54:58 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 02:54:58 INFO  CheckoutTest - Test passed successfully
+2026-12-12 02:54:58 INFO  CheckoutTest - Browser closed
+2026-12-12 02:54:58 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 02:54:59 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 02:54:59 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 02:54:59 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 02:54:59 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 02:54:59 INFO  InvalidLoginTest - Browser closed
+2026-12-12 02:54:59 INFO  LoginTest - Starting test execution
+2026-12-12 02:55:00 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 02:55:00 INFO  LoginTest - Executing valid login test
+2026-12-12 02:55:00 INFO  LoginTest - Login successful
+2026-12-12 02:55:00 INFO  LoginTest - Test passed successfully
+2026-12-12 02:55:01 INFO  LoginTest - Browser closed
+2026-12-12 02:55:01 INFO  ProductSortingTest - Starting test execution
+2026-12-12 02:55:02 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 02:55:02 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 02:55:02 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 02:55:02 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 02:55:03 INFO  ProductSortingTest - Browser closed
+2026-12-12 02:55:03 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 02:55:03 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 02:55:03 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 02:55:14 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 02:55:14 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 02:55:14 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 02:55:14 INFO  com.stqa.tests.BrowserTest - Starting test execution
+2026-12-12 02:55:16 INFO  com.stqa.tests.BrowserTest - SauceDemo website opened successfully
+2026-12-12 02:55:16 INFO  com.stqa.tests.BrowserTest - Test passed successfully
+2026-12-12 02:55:16 INFO  com.stqa.tests.BrowserTest - Browser closed
+2026-12-12 02:55:17 INFO  AddToCartTest - Extent report generated
+2026-12-12 04:03:27 INFO  LoginTest - Starting test execution
+2026-12-12 04:03:34 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 04:03:34 INFO  LoginTest - Executing valid login test
+2026-12-12 04:03:35 INFO  LoginTest - Login successful
+2026-12-12 04:03:35 INFO  LoginTest - Test passed successfully
+2026-12-12 04:03:35 INFO  LoginTest - Browser closed
+2026-12-12 04:03:35 INFO  AddToCartTest - Starting test execution
+2026-12-12 04:03:37 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 04:03:37 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 04:03:37 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 04:03:37 INFO  AddToCartTest - Test passed successfully
+2026-12-12 04:03:37 INFO  AddToCartTest - Browser closed
+2026-12-12 04:03:37 INFO  CheckoutTest - Starting test execution
+2026-12-12 04:03:39 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 04:03:39 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 04:03:40 ERROR CheckoutTest - Test failed
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20f160b1899993e8b78391288b50031c, getElementText {id=f.D5459B444B1F1DCE77E015CA2613138F.d.4E9DED772E8DE0157EA7F27DFA1E4D58.e.20}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/8h/221mbkss4w1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52342}, goog:processID: 80869, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:52342/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (20f160b1899993e8b78391288b50031c)] -> class name: title]
+Session ID: 20f160b1899993e8b78391288b50031c
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+	at com.stqa.pages.CartPage.getCartTitle(CartPage.java:19)
+	at CheckoutTest.completeCheckoutTest(CheckoutTest.java:32)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-12 04:03:40 INFO  CheckoutTest - Browser closed
+2026-12-12 04:03:40 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 04:03:41 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 04:03:41 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 04:03:51 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 04:03:51 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 04:03:51 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 04:03:51 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 04:03:52 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 04:03:52 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 04:03:52 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 04:03:53 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 04:03:53 INFO  InvalidLoginTest - Browser closed
+2026-12-12 04:03:53 INFO  ProductSortingTest - Starting test execution
+2026-12-12 04:03:54 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 04:03:54 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 04:03:54 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 04:03:54 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 04:03:54 INFO  ProductSortingTest - Browser closed
+2026-12-12 04:03:54 INFO  LoginTest - Extent report generated
+2026-12-12 04:04:52 INFO  LoginTest - Starting test execution
+2026-12-12 04:04:55 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 04:04:55 INFO  LoginTest - Executing valid login test
+2026-12-12 04:04:56 INFO  LoginTest - Login successful
+2026-12-12 04:04:56 INFO  LoginTest - Test passed successfully
+2026-12-12 04:04:56 INFO  LoginTest - Browser closed
+2026-12-12 04:04:56 INFO  AddToCartTest - Starting test execution
+2026-12-12 04:04:58 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 04:04:58 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 04:04:58 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 04:04:58 INFO  AddToCartTest - Test passed successfully
+2026-12-12 04:04:58 INFO  AddToCartTest - Browser closed
+2026-12-12 04:04:58 INFO  CheckoutTest - Starting test execution
+2026-12-12 04:05:00 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 04:05:00 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 04:05:00 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 04:05:00 INFO  CheckoutTest - Test passed successfully
+2026-12-12 04:05:00 INFO  CheckoutTest - Browser closed
+2026-12-12 04:05:00 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 04:05:01 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 04:05:01 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 04:05:12 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 04:05:12 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 04:05:12 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 04:05:12 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 04:05:13 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 04:05:13 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 04:05:14 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 04:05:14 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 04:05:14 INFO  InvalidLoginTest - Browser closed
+2026-12-12 04:05:14 INFO  ProductSortingTest - Starting test execution
+2026-12-12 04:05:15 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 04:05:15 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 04:05:15 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 04:05:15 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 04:05:15 INFO  ProductSortingTest - Browser closed
+2026-12-12 04:05:16 INFO  LoginTest - Extent report generated
+2026-12-12 04:05:55 INFO  LoginTest - Starting test execution
+2026-12-12 04:06:01 INFO  LoginTest - SauceDemo website opened successfully
+2026-12-12 04:06:01 INFO  LoginTest - Executing valid login test
+2026-12-12 04:06:01 INFO  LoginTest - Login successful
+2026-12-12 04:06:02 INFO  LoginTest - Test passed successfully
+2026-12-12 04:06:02 INFO  LoginTest - Browser closed
+2026-12-12 04:06:02 INFO  AddToCartTest - Starting test execution
+2026-12-12 04:06:04 INFO  AddToCartTest - SauceDemo website opened successfully
+2026-12-12 04:06:04 INFO  AddToCartTest - Starting Add To Cart Test
+2026-12-12 04:06:04 INFO  AddToCartTest - Product successfully added to cart
+2026-12-12 04:06:04 INFO  AddToCartTest - Test passed successfully
+2026-12-12 04:06:05 INFO  AddToCartTest - Browser closed
+2026-12-12 04:06:05 INFO  CheckoutTest - Starting test execution
+2026-12-12 04:06:06 INFO  CheckoutTest - SauceDemo website opened successfully
+2026-12-12 04:06:06 INFO  CheckoutTest - Starting Checkout Test
+2026-12-12 04:06:07 INFO  CheckoutTest - Checkout completed successfully
+2026-12-12 04:06:07 INFO  CheckoutTest - Test passed successfully
+2026-12-12 04:06:07 INFO  CheckoutTest - Browser closed
+2026-12-12 04:06:07 INFO  RemoveFromCartTest - Starting test execution
+2026-12-12 04:06:09 INFO  RemoveFromCartTest - SauceDemo website opened successfully
+2026-12-12 04:06:09 INFO  RemoveFromCartTest - Starting Remove From Cart Test
+2026-12-12 04:06:19 INFO  RemoveFromCartTest - Product successfully removed from cart
+2026-12-12 04:06:19 INFO  RemoveFromCartTest - Test passed successfully
+2026-12-12 04:06:19 INFO  RemoveFromCartTest - Browser closed
+2026-12-12 04:06:19 INFO  InvalidLoginTest - Starting test execution
+2026-12-12 04:06:21 INFO  InvalidLoginTest - SauceDemo website opened successfully
+2026-12-12 04:06:21 INFO  InvalidLoginTest - Starting Invalid Login Test
+2026-12-12 04:06:22 INFO  InvalidLoginTest - Invalid login correctly rejected
+2026-12-12 04:06:22 INFO  InvalidLoginTest - Test passed successfully
+2026-12-12 04:06:22 INFO  InvalidLoginTest - Browser closed
+2026-12-12 04:06:22 INFO  ProductSortingTest - Starting test execution
+2026-12-12 04:06:23 INFO  ProductSortingTest - SauceDemo website opened successfully
+2026-12-12 04:06:23 INFO  ProductSortingTest - Starting Product Sorting Test
+2026-12-12 04:06:23 INFO  ProductSortingTest - Products successfully sorted by price
+2026-12-12 04:06:24 INFO  ProductSortingTest - Test passed successfully
+2026-12-12 04:06:24 INFO  ProductSortingTest - Browser closed
+2026-12-12 04:06:24 INFO  LoginTest - Extent report generated
